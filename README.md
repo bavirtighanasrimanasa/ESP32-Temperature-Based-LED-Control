@@ -64,3 +64,13 @@ Wokwi Simulation
 The project was simulated and tested using Wokwi.
 
 Simulation Link: https://wokwi.com/projects/482817380821708801
+
+Project Output
+
+## Project Output
+
+### LED OFF (Temperature below 30°C)
+![LED OFF](LED_OFF.png)
+
+### LED ON (Temperature above 30°C)
+![LED ON](LED_ON.png)
