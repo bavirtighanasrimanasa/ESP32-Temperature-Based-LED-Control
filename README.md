@@ -1,2 +1,60 @@
-# ESP32-Temperature-Based-LED-Control
-ESP32-based temperature monitoring system using a DHT22 sensor to automatically control an LED based on temperature thresholds.
+ESP32 Temperature-Based LED Control
+
+Project Overview
+
+This project uses an ESP32 microcontroller and a DHT22 temperature and humidity sensor to monitor the surrounding temperature and automatically control an LED.
+
+When the temperature exceeds 30°C, the LED turns ON. When the temperature is 30°C or below, the LED turns OFF.
+
+Objectives
+
+- Monitor temperature using a DHT22 sensor.
+- Interface the sensor with an ESP32.
+- Automatically control an LED based on temperature.
+- Display temperature readings through the Serial Monitor.
+
+Components Used
+
+- ESP32 Development Board
+- DHT22 Temperature and Humidity Sensor
+- LED
+- Jumper Wires (for hardware implementation)
+
+Pin Connections
+
+Component   |   ESP32 Pin
+DHT22 Data  |   GPIO 15
+LED         |   GPIO 2
+
+Working Principle
+
+1. The DHT22 sensor measures the surrounding temperature.
+2. ESP32 reads the temperature data.
+3. The measured temperature is compared with the threshold of 30°C.
+4. If temperature is above 30°C, the LED turns ON.
+5. If temperature is 30°C or below, the LED turns OFF.
+6. Temperature readings are displayed every 2 seconds.
+
+Software and Tools
+
+- Arduino IDE
+- Wokwi Simulator
+- Embedded C++
+- DHTesp Library
+
+Output
+
+- Temperature above 30°C: LED ON.
+- Temperature at or below 30°C: LED OFF.
+
+Source Code
+
+The complete ESP32 source code is available in "ESP32_Temperature_LED.ino".
+
+Project Status
+
+Successfully tested using the Wokwi ESP32 simulator.
+
+Author
+
+Bavirti Ghana Sri Manasa
