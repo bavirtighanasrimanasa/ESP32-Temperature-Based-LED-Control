@@ -58,3 +58,9 @@ Successfully tested using the Wokwi ESP32 simulator.
 Author
 
 Bavirti Ghana Sri Manasa
+
+Wokwi Simulation
+
+The project was simulated and tested using Wokwi.
+
+Simulation Link: https://wokwi.com/projects/482817380821708801
