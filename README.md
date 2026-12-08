@@ -74,3 +74,17 @@ Project Output
 
 ### LED ON (Temperature above 30°C)
 ![LED ON](LED_ON.png)
+
+How to Run
+
+1. Open the Wokwi simulation link provided above.
+2. Start the ESP32 simulation.
+3. Open the Serial Monitor to view temperature readings.
+4. Change the DHT22 sensor temperature.
+5. Observe the LED response:
+   - Above 30°C: LED ON.
+   - At or below 30°C: LED OFF.
+
+Required Library
+
+- DHTesp
